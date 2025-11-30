@@ -1,0 +1,7 @@
+project_id = "bdaksvebilntrsmammtg"
+
+[auth]
+enabled = true
+
+[functions.ai-assistant]
+verify_jwt = false
