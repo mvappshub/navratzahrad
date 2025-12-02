@@ -1,0 +1,9 @@
+{
+  "nodeModulesDir": "auto",
+  "imports": {
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.84.0",
+    "@react-pdf/renderer": "npm:@react-pdf/renderer@4.2.0",
+    "react": "npm:react@18.2.0"
+  }
+}
+

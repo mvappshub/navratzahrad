@@ -1,0 +1,59 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+node_modules/
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite cache and temp files
+*.timestamp-*
+vite.config.ts.timestamp-*
+
+# Package manager files
+bun.lockb
+
+# Backup files
+*.zip
+*.bak
+*.backup
+zaloha.*
+
+# Build outputs
+.next/
+.nuxt/
+.output/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Deployment
+.vercel
+.netlify
